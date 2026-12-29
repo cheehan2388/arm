@@ -4,6 +4,8 @@
 
 This is the capstone project for my mechanical engineering course. Children often leave their Lego bricks and building blocks scattered on the table after playing. To help them tidy up, we built a robotic arm that detects the color and shape of each block, picks it up, and sorts it into its designated place.
 
+This was a group project. The code was uploaded by my teammate Song Ting Yu; the original repository is [sty112/object-grabbing-with-robotic-arm-using-computer-vision](https://github.com/sty112/object-grabbing-with-robotic-arm-using-computer-vision).
+
 ## How We Built It
 
 ### 1. Planning
@@ -21,7 +23,7 @@ After buying the materials, we cut the metal and wooden parts using equipment in
 
 ### 3. Programming
 
-I wrote most of the software, which works as follows:
+The software works as follows:
 
 1. **Detect the block.** The camera identifies the block's color and shape.
 2. **Locate the block.** The program calculates the x, y, z position of the block's center relative to the center of the camera.
